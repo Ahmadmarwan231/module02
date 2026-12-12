@@ -1,0 +1,57 @@
+1. SPENDING BY CATEGORY
+| Category | 3 months ago | 2 months ago | Last month | Total |
+|-----------|--------------|--------------|------------|-------|
+| Housing (rent, electricity, parking) | 2,205.40 | 2,212.10 | 2,198.60 | 6,616.10 |
+| Food (supermarket, market) | 570.95 | 847.60 | 578.60 | 1,997.15 |
+| Transport (transport pass, fuel) | 164.40 | 208.80 | 164.40 | 537.60 |
+| Kids and school | 0.00 | 240.00 | 197.60 | 437.60 |
+| Leisure (restaurants, cinema, park, bookshop) | 232.00 | 102.90 | 72.00 | 406.90 |
+| Insurance | 134.00 | 134.00 | 134.00 | 402.00 |
+| Subscriptions (streaming, music, fitness) | 80.97 | 80.97 | 113.96 | 275.90 |
+| Telecom | 85.00 | 85.00 | 85.00 | 255.00 |
+| Moving (one-off) | 0.00 | 0.00 | 54.90 | 54.90 |
+| Health | 23.80 | 0.00 | 15.40 | 39.20 |
+| Total | 3,496.52 | 3,911.37 | 3,614.46 | 11,022.35 |
+
+Amounts are spending only. Income is 6,000.00 every month (3,400.00 Lumio + 2,600.00 Kuiper Stellar Transport) and is not in the table.
+
+2. ANOMALIES
+| Date | Label | Amount (€) | Problem |
+|------|-------|------------|---------|
+| 2 months ago, day 14 | CARD HYPERION SUPERMARKET | -132.40 (charged twice) | Same shop, same amount, same day: probable duplicate charge. That month has 6 supermarket charges against 4 in the other two months. To be refunded. |
+| 3 months ago, day 12 and 2 months ago, day 12 | DD STREAMGALAXY | -12.99 (twice each time) | The same direct debit is taken twice on the same day, two months in a row. Either two subscriptions or a billing error. |
+| Last month, day 12 | DD STREAMGALAXY | -15.99 | One of the two debits went up from 12.99 to 15.99 (+23%) with no explanation. |
+| Last month, day 14 | DD GALACTIC PRIME MONTHLY SUBSCRIPTION | -29.99 | New subscription that did not exist in the two previous months. Nobody may remember signing up. |
+| 2 months ago, day 27 | CARD FUEL ORBITAL STATION 7 | -112.80 | 65% more than the 68.40 paid in each of the two other months. Unusual trip or error to check. |
+| Every month, day 7 and 8 | DD VOGON INSURANCE HOME and DD TOWEL INSURANCE HOME CONTENTS | -42.00 and -38.00 | Two home-related policies every month (80.00 in total). It may be legitimate (building and contents), but the cover should be checked for overlap. |
+
+3. SAVINGS
+| Saving | Calculation | Gain over a year (€) |
+|--------|-------------|----------------------|
+| Cancel the Galactic Prime subscription (unrecognised, if nobody uses it) | 29.99 x 12 months | 359.88 |
+| Cancel the second StreamGalaxy subscription (keep only one) | 12.99 x 12 months | 155.88 |
+| Get the duplicate supermarket charge refunded (one-off gain) | 132.40 once | 132.40 |
+| Total | | 648.16 |
+
+4. MONTHLY BUDGET ON MAGRATHEA
+| Item | Monthly amount (€) | Comment |
+|-----------|--------------------|---------|
+| Rent | 1,650.00 | New rent including charges (given). |
+| Electricity | 95.37 | Average of the 3 months (95.40, 102.10, 88.60). Assumes it is not covered by the "charges"; remove it if it is. |
+| Food | 621.58 | Average of the 3 months, without the 132.40 duplicate charge. |
+| Transport pass | 96.00 | The Light City pass will not work on Magrathea. Assumed same price for a new pass, to be confirmed. |
+| Fuel | 83.20 | Average of the 3 months. |
+| Telecom | 85.00 | Same broadband and plan, moved to the new address. |
+| Subscriptions | 68.96 | StreamGalaxy 15.99 + 12.99, Babel Music 9.99, Galactic Prime 29.99 (state of last month, before the savings above). |
+| Zaphod Fitness Club Light City | 0.00 | 45.00 removed: the club is in Light City. |
+| Residence parking Light City | 0.00 | 60.00 removed: tied to the Light City flat. To check if the new flat needs parking. |
+| Insurance | 134.00 | Same cost. Policies must be updated to the new address. |
+| Leisure | 135.63 | Average of the 3 months. |
+| Kids and school | 145.87 | Average of the 3 months. The 110.00 school canteen (Light City) is assumed to continue at the new school. |
+| Health | 13.07 | Average of the 3 months. |
+| Total | 3,128.68 | The moving boxes (54.90) are a one-off and are not included. |
+
+Notes on the forecast:
+- Today the household spends on average 3,655.82 per month (moving boxes excluded). The forecast is 527.14 lower, mostly because of the lower rent (-400.00) and the Light City items that disappear (-105.00).
+- If the 2 monthly savings above are applied (29.99 + 12.99 = 42.98 per month), the total becomes 3,085.70.
+- Income today is 6,000.00 per month. If only the Lumio salary (3,400.00) is left, 271.32 remains per month after the forecast budget; with both salaries, 2,871.32.
